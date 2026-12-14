@@ -27,7 +27,7 @@
   "dependencies": {
     "chalk": "^2.4.2",
     "commander": "^8.3.0",
-    "translate": "^1.4.1"
+    "translate": "^3.0.0"
   },
   "devDependencies": {
     "pkg": "^5.8.0",
